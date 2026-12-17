@@ -13,7 +13,17 @@ A deep learning pipeline built with PyTorch and MNE-Python to classify neurologi
 * **MNE-Python** (EEG signal processing)
 * **OpenNeuro** (`ds004504` dataset)
 
-##  How to Run
-1. *pip install torch mne openneuro-py numpy
-2. *python train.py
-3. *python predict.py
+### Core Workflow Commands
+When running the project from your terminal, use these core commands:
+
+- **Install dependencies** (if not already installed):
+  ```bash
+  pip install torch mne openneuro-py numpy
+
+- **Train the model**:
+  '''bash
+  python train.py
+
+- **Run predictions**:
+  '''bash
+  python predict.py

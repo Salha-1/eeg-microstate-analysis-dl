@@ -14,6 +14,6 @@ A deep learning pipeline built with PyTorch and MNE-Python to classify neurologi
 * **OpenNeuro** (`ds004504` dataset)
 
 ##  How to Run
-1.pip install torch mne openneuro-py numpy
-2.python train.py
-3.python predict.py
+1. **pip install torch mne openneuro-py numpy
+2. **python train.py
+3. **python predict.py

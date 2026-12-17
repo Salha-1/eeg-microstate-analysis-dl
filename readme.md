@@ -21,9 +21,7 @@ When running the project from your terminal, use these core commands:
   pip install torch mne openneuro-py numpy
 
 - **Train the model**:
-  '''bash
   python train.py
 
 - **Run predictions**:
-  '''bash
   python predict.py
